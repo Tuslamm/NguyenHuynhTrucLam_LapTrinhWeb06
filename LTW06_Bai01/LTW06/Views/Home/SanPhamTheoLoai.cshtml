@@ -1,0 +1,37 @@
+﻿@model IEnumerable<LTW06.Models.SanPham>
+@{
+    ViewBag.Title = "Sản phẩm theo loại";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container" style="text-align:center; margin-top:30px;">
+    <h2 class="section-title" style="color:#333; margin-bottom:25px;">Danh sách sản phẩm</h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:25px; justify-items:center;">
+            @foreach (var sp in Model)
+            {
+                var spId = (sp.MaSP ?? "").Trim();
+                <div style="background-color:white; border:1px solid #ddd; border-radius:8px; padding:15px; width:220px;
+                            box-shadow:0 2px 8px rgba(0,0,0,0.08); transition:transform 0.25s, box-shadow 0.25s;">
+                    <img src="@sp.Hinh" alt="@sp.TenSP"
+                         style="width:100%; height:140px; object-fit:cover; border-radius:6px; margin-bottom:10px;" />
+
+                    <h3 style="font-size:16px; color:#333; margin-bottom:6px;">@sp.TenSP</h3>
+                    <p style="color:#555; font-size:14px; margin-bottom:8px;">
+                        @String.Format("{0:N0}", sp.Gia) ₫
+                    </p>
+
+                    @Html.ActionLink("Xem chi tiết", "ChiTietSP", "Home", new { id = spId }, new { @class = "product-button", style = "display:inline-block; padding:6px 12px; background-color:#3498db; color:white; text-decoration:none; border-radius:4px; font-size:14px;" })
+
+     
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <p style="margin-top:20px; color:#888;">Không có sản phẩm nào trong loại này.</p>
+    }
+</div>

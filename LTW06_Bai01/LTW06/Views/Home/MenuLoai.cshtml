@@ -1,0 +1,22 @@
+﻿@model IEnumerable<LTW06.Models.Loai>
+
+<h3>Danh mục sản phẩm</h3>
+<ul>
+    <li>
+        @Html.ActionLink("Tất cả sản phẩm", "ShowDSSP", "Home")
+    </li>
+    @foreach (var loai in Model)
+
+    {
+        <li>
+            @Html.ActionLink(loai.TenLoai, "SanPhamTheoLoai", "Home", new { id = loai.MaLoai.Trim() }, null)
+
+        </li>
+    }
+
+
+
+</ul>
+
+
+

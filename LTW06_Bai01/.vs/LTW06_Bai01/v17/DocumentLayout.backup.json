@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|e:\\nguyenhuynhtruclam_2001230427\\ltw06_bai01\\ltw06\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\views\\home\\menuloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\home\\menuloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|e:\\nguyenhuynhtruclam_2001230427\\ltw06_bai01\\ltw06\\views\\home\\chitietsp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\home\\chitietsp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|e:\\nguyenhuynhtruclam_2001230427\\ltw06_bai01\\ltw06\\content\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\content\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\views\\home\\sanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\home\\sanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDSSP.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LTW06\\Views\\Home\\ShowDSSP.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|e:\\nguyenhuynhtruclam_2001230427\\ltw06_bai01\\ltw06\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\models\\dulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\models\\dulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\models\\chitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\models\\chitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\models\\loai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\models\\loai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|e:\\nguyenhuynhtruclam_2001230427\\ltw06_bai01\\ltw06\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDSL.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LTW06\\Views\\Home\\ShowDSL.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDKH.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LTW06\\Views\\Home\\ShowDKH.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\ltw06\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD141722-F9AA-4255-A76B-25E889BACD39}|LTW06\\LTW06.csproj|solutionrelative:ltw06\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T16:30:48.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChiTietSP.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ChiTietSP.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\ChiTietSP.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ChiTietSP.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\ChiTietSP.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T20:37:41.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LTW06\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LTW06\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAmwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:35:40.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuLoai.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\MenuLoai.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\MenuLoai.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\MenuLoai.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\MenuLoai.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T18:32:06.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "LTW06\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T17:19:26.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "style.css",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Content\\css\\style.css",
+              "RelativeDocumentMoniker": "LTW06\\Content\\css\\style.css",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Content\\css\\style.css",
+              "RelativeToolTip": "LTW06\\Content\\css\\style.css",
+              "ViewState": "AgIAANMBAAAAAAAAAAAAwPABAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-07T20:16:58.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T18:53:52.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SanPhamTheoLoai.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\SanPhamTheoLoai.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T18:33:00.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShowDSSP.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDSSP.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\ShowDSSP.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDSSP.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\ShowDSSP.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T16:31:00.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DuLieu.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\DuLieu.cs",
+              "RelativeDocumentMoniker": "LTW06\\Models\\DuLieu.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\DuLieu.cs",
+              "RelativeToolTip": "LTW06\\Models\\DuLieu.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAArwC4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:32:16.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChiTiet.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\ChiTiet.cs",
+              "RelativeDocumentMoniker": "LTW06\\Models\\ChiTiet.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\ChiTiet.cs",
+              "RelativeToolTip": "LTW06\\Models\\ChiTiet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:55:31.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "LTW06\\App_Start\\RouteConfig.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "LTW06\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:13:32.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "LTW06\\App_Start\\FilterConfig.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "LTW06\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:13:30.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "LTW06\\Models\\SanPham.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\SanPham.cs",
+              "RelativeToolTip": "LTW06\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:32:09.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Loai.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\Loai.cs",
+              "RelativeDocumentMoniker": "LTW06\\Models\\Loai.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\Loai.cs",
+              "RelativeToolTip": "LTW06\\Models\\Loai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:37:01.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "LTW06\\Models\\KhachHang.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\KhachHang.cs",
+              "RelativeToolTip": "LTW06\\Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:36:59.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\HoaDon.cs",
+              "RelativeDocumentMoniker": "LTW06\\Models\\HoaDon.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Models\\HoaDon.cs",
+              "RelativeToolTip": "LTW06\\Models\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:37:00.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T19:06:02.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShowDSL.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDSL.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\ShowDSL.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDSL.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\ShowDSL.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T16:30:59.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ShowDKH.cshtml",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDKH.cshtml",
+              "RelativeDocumentMoniker": "LTW06\\Views\\Home\\ShowDKH.cshtml",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\Views\\Home\\ShowDKH.cshtml",
+              "RelativeToolTip": "LTW06\\Views\\Home\\ShowDKH.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T16:30:58.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "LTW06\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "E:\\NguyenHuynhTrucLam_2001230427\\LTW06_Bai01\\LTW06\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "LTW06\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:13:35.103Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
